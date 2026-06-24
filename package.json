@@ -1,0 +1,17 @@
+{
+  "name": "fintechx-api",
+  "version": "1.0.0",
+  "description": "API REST para FintechX",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "joi": "^17.4.0"
+  },
+  "devDependencies": {
+    "jest": "^27.0.6"
+  }
+}
